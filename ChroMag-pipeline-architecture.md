@@ -39,4 +39,3 @@ Entry points are ways to call the pipeline code to perform different actions, fo
 - reprocessing
 
 ![chromag-architecture](https://user-images.githubusercontent.com/713524/187819636-7d01285a-95cc-44a0-acc4-0ec4212dc73a.png)
-s
