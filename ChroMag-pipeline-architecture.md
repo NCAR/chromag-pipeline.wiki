@@ -38,5 +38,5 @@ Entry points are ways to call the pipeline code to perform different actions, fo
 - near real-time processing
 - reprocessing
 
-![chromag-architecture](https://user-images.githubusercontent.com/713524/185712546-f4d8c4e5-2d55-44b6-ba35-d27ecb934407.png)
+![chromag-architecture](https://user-images.githubusercontent.com/713524/187819636-7d01285a-95cc-44a0-acc4-0ec4212dc73a.png)
 s
